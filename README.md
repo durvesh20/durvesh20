@@ -8,7 +8,7 @@ Building practical web products, SaaS workflows, and CRM applications across fro
 > LinkedIn URL above is the recommended custom URL and must be checked/set in LinkedIn before it is treated as the live profile URL.  
 > Portfolio: **Coming soon** — add the verified URL only after deployment is explicitly approved.
 
-## About1
+## About
 
 I am a Full Stack MERN Developer focused on building reliable product experiences, clean REST APIs, and maintainable application workflows. My work spans frontend development, backend services, database-backed features, CRM workflows, and reporting systems.
 
