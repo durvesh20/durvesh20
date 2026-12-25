@@ -80,7 +80,7 @@ A personal market-scanning and paper-trading engineering project exploring data-
 
 - **Email:** [durveshwable2001@gmail.com](mailto:durveshwable2001@gmail.com)
 - **GitHub:** [github.com/durvesh20](https://github.com/durvesh20)
-- **LinkedIn:** [linkedin.com/in/durvesh-wabale](https://www.linkedin.com/in/durvesh-wabale/) *(recommended URL; verify/set in LinkedIn)*
+- **LinkedIn:** [[linkedin.com/in/durvesh-wabale](https://www.linkedin.com/in/durvesh-wabale](https://www.linkedin.com/in/durvesh-wabale-336145376/)
 - **Portfolio:** Coming soon — add only after deployment is approved and a working URL is verified.
 - **Location:** Badlapur, Maharashtra, India
 
