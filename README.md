@@ -8,7 +8,7 @@ Building practical web products, SaaS workflows, and CRM applications across fro
 > LinkedIn URL above is the recommended custom URL and must be checked/set in LinkedIn before it is treated as the live profile URL.  
 > Portfolio: **Coming soon** — add the verified URL only after deployment is explicitly approved.
 
-## About
+## About1
 
 I am a Full Stack MERN Developer focused on building reliable product experiences, clean REST APIs, and maintainable application workflows. My work spans frontend development, backend services, database-backed features, CRM workflows, and reporting systems.
 
@@ -86,4 +86,3 @@ A personal market-scanning and paper-trading engineering project exploring data-
 
 ---
 
-*Profile README draft for review. It is stored in the private Durvesh_portfolio repository and has not been published to a public GitHub profile repository.*
