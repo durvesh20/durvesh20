@@ -3,7 +3,7 @@
 **Full Stack MERN Developer**  
 Building practical web products, SaaS workflows, and CRM applications across frontend and backend systems.
 
-[GitHub](https://github.com/durvesh20) · [LinkedIn](https://www.linkedin.com/in/durvesh-wabale/) · [Email](mailto:durveshwable2001@gmail.com)
+[GitHub](https://github.com/durvesh20) · [LinkedIn](https://www.linkedin.com/in/durvesh-wabale-336145376/) · [Email](mailto:durveshwable2001@gmail.com)
 
 > LinkedIn URL above is the recommended custom URL and must be checked/set in LinkedIn before it is treated as the live profile URL.  
 > Portfolio: **Coming soon** — add the verified URL only after deployment is explicitly approved.
