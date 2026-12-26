@@ -1,6 +1,6 @@
 # Durvesh Wabale
 
-**Full Stack MERN Developer**  
+**MERN Stack Developer (Full Stack)**  
 I build web applications and SaaS products, working across frontend interfaces, backend services, APIs, and databases.
 
 ## Tech Stack
